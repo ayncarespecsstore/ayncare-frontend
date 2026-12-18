@@ -75,7 +75,7 @@ export function SiteHeader() {
             ))}
           </nav>
 
-          <div className="flex items-center gap-2 sm:gap-2.5">
+          <div className="flex items-center gap-1.5 sm:gap-2.5">
             <button
               type="button"
               onClick={() => setSearchOpen(true)}
@@ -98,7 +98,7 @@ export function SiteHeader() {
             <button
               type="button"
               onClick={() => navigate("/login")}
-              className="hidden sm:inline-flex items-center gap-2 rounded-full border border-slate-900/15 bg-white/80 px-4 py-2.5 text-[0.58rem] font-bold uppercase tracking-[0.16em] text-slate-900 shadow-sm transition-all duration-300 hover:bg-[#0d1522] hover:text-white active:scale-95 cursor-pointer"
+              className="inline-flex items-center gap-1.5 sm:gap-2 rounded-full border border-slate-900/15 bg-white/80 px-3 py-2 sm:px-4 sm:py-2.5 text-[0.58rem] font-bold uppercase tracking-[0.14em] sm:tracking-[0.16em] text-slate-900 shadow-sm transition-all duration-300 hover:bg-[#0d1522] hover:text-white active:scale-95 cursor-pointer"
               title="Staff & Store Login"
             >
               <LogIn className="size-3.5 text-sky-600" />
@@ -240,6 +240,18 @@ export function SiteHeader() {
                   <span>Search</span>
                 </button>
               </div>
+
+              <button
+                type="button"
+                onClick={() => {
+                  setMenuOpen(false);
+                  navigate("/login");
+                }}
+                className="flex h-11 w-full items-center justify-center gap-2 rounded-xl border border-sky-400/30 bg-sky-500/10 px-3 text-[0.72rem] font-bold uppercase tracking-wider text-sky-200 transition-all hover:bg-sky-500/20 active:scale-95 cursor-pointer"
+              >
+                <LogIn className="size-3.5 text-sky-300" />
+                <span>Staff & Store Login</span>
+              </button>
             </div>
           </motion.div>
         ) : null}
